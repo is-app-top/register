@@ -1,0 +1,13 @@
+{
+  "subdomain": "typoai",
+  "domain": "is-app.top",
+  "email_or_discord": "75007716+alei413@users.noreply.github.com",
+  "github_username": "alei413",
+  "description": "TypoAI is an open-source AI-assisted formatter for WeChat and other Chinese content platforms.",
+  "ttl": 3600,
+  "records": {
+    "CNAME": [
+      "typoai-wechat-global.edgeone.dev"
+    ]
+  }
+}
