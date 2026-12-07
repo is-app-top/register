@@ -1,0 +1,23 @@
+{
+  "subdomain": "code100",
+  "domain": "is-app.top",
+  "email_or_discord": "jshaofa-ui",
+  "github_username": "jshaofa1-svg",
+  "description": "Catch-all email receiving for 100milionseek account registration",
+  "ttl": 300,
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "target": "mx1.forwardemail.net"
+      },
+      {
+        "priority": 10,
+        "target": "mx2.forwardemail.net"
+      }
+    ],
+    "TXT": [
+      "forward-email=jshaofa@gmail.com"
+    ]
+  }
+}
