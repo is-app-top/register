@@ -1,0 +1,11 @@
+{
+  "subdomain": "veyltharfork",
+  "domain": "is-app.top",
+  "email_or_discord": "princegianandales100@gmail.com",
+  "github_username": "princegianandales100-cell",
+  "description": "Website for the VEYLTHAR medieval RPG game, hosted on Netlify.",
+  "ttl": 3600,
+  "records": {
+    "CNAME": "veylthar.netlify.app"
+  }
+}
