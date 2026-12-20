@@ -1,0 +1,12 @@
+{
+  "subdomain": "yoio",
+  "domain": "is-app.top",
+  "email_or_discord": "max928797@gmail.com",
+  "github_username": "bitchballout",
+  "description": "yoio - rule-based chatbot, no AI, personal/free/non-commercial, trying to be communicative to the whole world (https://yoio.is-a.software)",
+  "records": {
+    "CNAME": [
+      "yoio-2tq.pages.dev"
+    ]
+  }
+}
