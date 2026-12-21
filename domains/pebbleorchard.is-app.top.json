@@ -1,0 +1,17 @@
+{
+  "subdomain": "pebbleorchard",
+  "domain": "is-app.top",
+  "email_or_discord": "isapp@mltt.loc.cc",
+  "github_username": "tom2126-512515125fa",
+  "description": "Personal email forwarding subdomain for receiving mail via Forward Email.",
+  "records": {
+    "MX": [
+      { "priority": 0, "target": "mx1.forwardemail.net" },
+      { "priority": 0, "target": "mx2.forwardemail.net" }
+    ],
+    "TXT": [
+      "forward-email=1179229492@qq.com",
+      "v=spf1 a include:spf.forwardemail.net -all"
+    ]
+  }
+}
